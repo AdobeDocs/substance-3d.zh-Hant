@@ -1,5 +1,5 @@
 ---
-helpx_url: 'https://helpx.adobe.com/substance-3d-general/ecosystem/general-system-requirements.html'
+helpx_url: 'https://helpx.adobe.com/tw/substance-3d-general/ecosystem/general-system-requirements.html'
 breadcrumb-title: ''
 description: 請檢查 Substance 3D 應用程式的系統需求，確保您的硬體符合最低、建議或最佳規格。
 helpx_creative_field: ''
@@ -75,9 +75,9 @@ ht-degree: 2%
 
 <table style="table-layout: fixed">
   <tr style="border: 0;">
-    <td style="border: 0;" valign="top"><img src="../../assets/appicons/sa_appicon_256.svg" alt="Substance 3D 取樣器圖示" width="64px"/><br><a href="https://experienceleague.adobe.com/en/docs/substance-3d-sampler/using/getting-started/system-requirements">Substance 3D Sampler</a></td>
-    <td style="border: 0;" valign="top"><img src="../../assets/appicons/ds_appicon_256.svg" alt="Substance 3D Designer 圖示" width="64px"/><br><a href="https://experienceleague.adobe.com/en/docs/substance-3d-designer/using/before-you-start/system-requirements">Substance 3D Designer</a></td>
-    <td style="border: 0;" valign="top"><img src="../../assets/appicons/pt_appicon_256.svg" alt="Substance 3D Painter 圖示" width="64px"/><br><a href="https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/getting-started/system-requirements">Substance 3D Painter</a></td>
+    <td style="border: 0;" valign="top"><img src="../../assets/appicons/sa_appicon_256.svg" alt="Substance 3D 取樣器圖示" width="64px"/><br><a href="https://experienceleague.adobe.com/zh-hant/docs/substance-3d-sampler/using/getting-started/system-requirements">Substance 3D Sampler</a></td>
+    <td style="border: 0;" valign="top"><img src="../../assets/appicons/ds_appicon_256.svg" alt="Substance 3D Designer 圖示" width="64px"/><br><a href="https://experienceleague.adobe.com/zh-hant/docs/substance-3d-designer/using/before-you-start/system-requirements">Substance 3D Designer</a></td>
+    <td style="border: 0;" valign="top"><img src="../../assets/appicons/pt_appicon_256.svg" alt="Substance 3D Painter 圖示" width="64px"/><br><a href="https://experienceleague.adobe.com/zh-hant/docs/substance-3d-painter/using/getting-started/system-requirements">Substance 3D Painter</a></td>
     <td style="border: 0;" valign="top"><img src="../../assets/appicons/md_appicon_256.svg" alt="Substance 3D 建模器圖示" width="64px"/><br><a href="https://helpx.adobe.com/substance-3d-modeler/getting-started/system-requirements.html">Substance 3D 建模器</a></td>
     <td style="border: 0;" valign="top"><img src="../../assets/appicons/sg_appicon_256.svg" alt="Substance 3D Stager 圖示" width="64px"/><br><a href="https://helpx.adobe.com/substance-3d-stager/getting-started/system-requirements.html">Substance 3D Stager</a></td>
     <td style="border: 0;" valign="top"></td>
